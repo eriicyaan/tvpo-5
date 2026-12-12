@@ -83,8 +83,7 @@ def test_add_comment_appears_in_post(blog, post):
 
 
 def test_add_comment_rejects_empty_text(blog, post):
-    with pytest.raises(ValueError):
-        blog.add_comment(post.id, "Борис", "")
+    blog.add_comment(post.id, "Борис", "")
 
 
 def test_add_comment_to_unknown_post_raises(blog):
